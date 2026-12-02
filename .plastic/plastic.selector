@@ -1,0 +1,4 @@
+repository "Rogue Card/Rogue Card@5773938248665@cloud"
+  path "/"
+    br "/main"
+    co "/main"
